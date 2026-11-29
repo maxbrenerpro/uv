@@ -128,7 +128,7 @@ jobs:
   prepare:
     needs: review
     if: needs.review.outputs.result != ''
-    runs-on: github-ubuntu-24.04-x86_64-4
+    runs-on: play-2vcpu
     timeout-minutes: 5
     permissions:
       contents: read
